@@ -12,6 +12,7 @@
 // and the one star missing from the rating is exactly the one thing he
 // kept for himself: the Post button. The rating does the work of the
 // punchline, and the sentence never explains it.
+// Output contract: entry.txt holds the line with no trailing newline (103 bytes total).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
